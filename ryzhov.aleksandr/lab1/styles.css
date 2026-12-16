@@ -1,4 +1,3 @@
-
 body {
   color: #333;
 }
@@ -16,6 +15,7 @@ form {
   align-items: center;
   background-color: #f2f2f2;
 }
+
 .reg-form-field {
   display: table-row;
 }
@@ -31,7 +31,8 @@ form {
   color: #333;
 }
 
-label, input {
+label,
+input {
   display: table-cell;
   margin: 10px;
   font: 16px "Fira Sans", sans-serif;
